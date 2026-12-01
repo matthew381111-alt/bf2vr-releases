@@ -11,7 +11,7 @@ Play **Star Wars Battlefront II Classic (2005)** in VR, 2-Player Local Splitscre
    - Downloads all required mod packs (`dinput8.dll`, `addon\ZOM`, models, sounds, custom Imperial UI, and VR assets) with SHA-256 verification.
    - Installs `BF2VR\update-mod.bat` inside your game folder for 1-click future updates (future patches only download what changed!).
    - Backs up replaced files to `GameData\bf2vr_backups\` and keeps your personal settings untouched.
-4. *(First time only)* Run **`BF2VR\set-large-address.bat`** once inside your game folder so Battlefront II can use 4 GB of RAM.
+   - Automatically enables the **4 GB Large Address Aware** patch on `BattlefrontII.exe` (with a `BattlefrontII.exe.bak` backup).
 
 ## How to Play Multiplayer Co-Op Zombies
 
@@ -23,3 +23,4 @@ Play **Star Wars Battlefront II Classic (2005)** in VR, 2-Player Local Splitscre
 - **Update later:** Double-click **`BF2VR\update-mod.bat`** in your game folder.
 - **Offline ZIP import:** Drag and drop any mod `.zip` pack onto **`BF2VR\update-mod.bat`**.
 - **Return to stock game:** Run **`BF2VR\uninstall.bat`** or **`BF2VR\launch-stock.bat`**.
+
